@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NEXTRON</title>
+  <style>
+    body {
+      background: #0b0c10;
+      font-family: Arial, sans-serif;
+      color: #fff;
+      text-align: center;
+      padding: 40px;
+    }
+    h1 {
+      color: cyan;
+      font-size: 36px;
+      margin-bottom: 20px;
+      letter-spacing: 2px;
+    }
+    .btn {
+      display: block;
+      margin: 12px auto;
+      padding: 14px;
+      width: 260px;
+      border-radius: 12px;
+      text-decoration: none;
+      font-size: 18px;
+      font-weight: bold;
+      color: #fff;
+      background: linear-gradient(45deg, #00f0ff, #b768ff);
+      box-shadow: 0 4px 12px rgba(0,0,0,0.5);
+      transition: transform 0.2s, box-shadow 0.2s;
+    }
+    .btn:hover {
+      transform: scale(1.05);
+      box-shadow: 0 6px 16px rgba(0,0,0,0.6);
+    }
+  </style>
+</head>
+<body>
+  <h1>NEXTRON</h1>
+  
+  <a class="btn" href="https://youtu.be/6Im_lUjLdwM?si=TAuivoO2nrj-NiG1" target="_blank">👍 YouTube Video Beğen</a>
+  <a class="btn" href="https://youtu.be/6Im_lUjLdwM?si=TAuivoO2nrj-NiG1" target="_blank">💬 Yorum Yap</a>
+  <a class="btn" href="https://youtu.be/6Im_lUjLdwM?si=TAuivoO2nrj-NiG1" target="_blank">🔔 Kanal Abone Ol</a>
+  <a class="btn" href="https://t.me/Westron05" target="_blank">📲 Telegram Katıl</a>
+
+</body>
+</html>
